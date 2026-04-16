@@ -7,14 +7,14 @@ export const cardBriefSchema = z.object({
   localId: z.union([z.string(), z.number()]).optional(),
   name: z.string(),
   image: z.string().nullable().optional(),
+  rarity: z.string().optional(),
+  types: z.array(z.string()).optional(),
 });
 
 export const cardDetailSchema = cardBriefSchema.extend({
   category: z.string().optional(),
-  rarity: z.string().optional(),
   illustrator: z.string().optional(),
   hp: z.number().optional(),
-  types: z.array(z.string()).optional(),
   stage: z.string().optional(),
   suffix: z.string().optional(),
   set: z

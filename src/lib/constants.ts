@@ -2,6 +2,8 @@ import type { Language } from "@/types/language";
 
 export const APP_NAME = "CheckMyTCG";
 
+export const LANGUAGE_COOKIE = "checkmytcg.lang";
+
 export const TCGDEX_BASE_URL =
   process.env.NEXT_PUBLIC_TCGDEX_BASE_URL ?? "https://api.tcgdex.net/v2";
 
