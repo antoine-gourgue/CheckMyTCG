@@ -30,7 +30,8 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files — local overrides only
+# env — copy .env.example to .env locally
+.env
 .env*.local
 
 # vercel
